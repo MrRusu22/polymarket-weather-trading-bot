@@ -1,0 +1,1914 @@
+{
+  "success": true,
+  "trades": [
+    {
+      "date": "2025-02-02",
+      "bin": "6\u00b0C to 7\u00b0C",
+      "model_prob": 0.4989,
+      "market_price": 0.16,
+      "fill_price": 0.1608,
+      "edge": 0.3389,
+      "stake": 1.02,
+      "shares": 6.32,
+      "payout": 0.0,
+      "notional_cap": 3.65,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 8.7,
+      "actual_bin": 9,
+      "result": "LOSS",
+      "pnl": -1.02,
+      "bankroll": 98.98,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-02-03",
+      "bin": "10\u00b0C to 11\u00b0C",
+      "model_prob": 0.4345,
+      "market_price": 0.265,
+      "fill_price": 0.2663,
+      "edge": 0.1695,
+      "stake": 0.83,
+      "shares": 3.13,
+      "payout": 3.13,
+      "notional_cap": 4.65,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 10.4,
+      "actual_bin": 10,
+      "result": "WIN",
+      "pnl": 2.25,
+      "bankroll": 101.23,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-02-04",
+      "bin": "14C",
+      "model_prob": 0.3747,
+      "market_price": 0.1531,
+      "fill_price": 0.1539,
+      "edge": 0.2216,
+      "stake": 2.58,
+      "shares": 16.74,
+      "payout": 0.0,
+      "notional_cap": 3.62,
+      "liq_capped": false,
+      "regime": 1.0,
+      "actual_temp": 17.1,
+      "actual_bin": 17,
+      "result": "LOSS",
+      "pnl": -2.58,
+      "bankroll": 98.66,
+      "source": "simulated"
+    },
+    {
+      "date": "2025-03-01",
+      "bin": "11\u00b0C",
+      "model_prob": 0.4396,
+      "market_price": 0.035,
+      "fill_price": 0.0352,
+      "edge": 0.4046,
+      "stake": 1.05,
+      "shares": 29.79,
+      "payout": 0.0,
+      "notional_cap": 1.68,
+      "liq_capped": false,
+      "regime": 1.0,
+      "actual_temp": 5.5,
+      "actual_bin": 6,
+      "result": "LOSS",
+      "pnl": -1.05,
+      "bankroll": 97.61,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-03-03",
+      "bin": "8\u00b0C to 9\u00b0C",
+      "model_prob": 0.5764,
+      "market_price": 0.0855,
+      "fill_price": 0.0859,
+      "edge": 0.4909,
+      "stake": 2.61,
+      "shares": 30.32,
+      "payout": 0.0,
+      "notional_cap": 2.61,
+      "liq_capped": true,
+      "regime": 1.0,
+      "actual_temp": 12.7,
+      "actual_bin": 13,
+      "result": "LOSS",
+      "pnl": -2.61,
+      "bankroll": 95.0,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-03-03",
+      "bin": "9\u00b0C to 10\u00b0C",
+      "model_prob": 0.632,
+      "market_price": 0.46,
+      "fill_price": 0.4623,
+      "edge": 0.172,
+      "stake": 4.75,
+      "shares": 10.28,
+      "payout": 0.0,
+      "notional_cap": 4.75,
+      "liq_capped": false,
+      "regime": 1.0,
+      "actual_temp": 12.7,
+      "actual_bin": 13,
+      "result": "LOSS",
+      "pnl": -4.75,
+      "bankroll": 90.25,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-03-04",
+      "bin": "14\u00b0C or higher",
+      "model_prob": 0.95,
+      "market_price": 0.1615,
+      "fill_price": 0.1623,
+      "edge": 0.7885,
+      "stake": 2.15,
+      "shares": 13.28,
+      "payout": 13.28,
+      "notional_cap": 3.31,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 18.7,
+      "actual_bin": 19,
+      "result": "WIN",
+      "pnl": 10.9,
+      "bankroll": 101.15,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-03-05",
+      "bin": "17\u00b0C or higher",
+      "model_prob": 0.95,
+      "market_price": 0.1485,
+      "fill_price": 0.1492,
+      "edge": 0.8015,
+      "stake": 3.56,
+      "shares": 23.84,
+      "payout": 23.84,
+      "notional_cap": 3.56,
+      "liq_capped": true,
+      "regime": 0.5,
+      "actual_temp": 21.3,
+      "actual_bin": 21,
+      "result": "WIN",
+      "pnl": 19.88,
+      "bankroll": 121.03,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-03-06",
+      "bin": "18\u00b0C or higher",
+      "model_prob": 0.95,
+      "market_price": 0.081,
+      "fill_price": 0.0814,
+      "edge": 0.869,
+      "stake": 3.14,
+      "shares": 38.63,
+      "payout": 38.63,
+      "notional_cap": 3.14,
+      "liq_capped": true,
+      "regime": 1.0,
+      "actual_temp": 20.0,
+      "actual_bin": 20,
+      "result": "WIN",
+      "pnl": 34.77,
+      "bankroll": 155.81,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-03-07",
+      "bin": "17\u00b0C or higher",
+      "model_prob": 0.95,
+      "market_price": 0.1845,
+      "fill_price": 0.1854,
+      "edge": 0.7655,
+      "stake": 4.13,
+      "shares": 22.25,
+      "payout": 22.25,
+      "notional_cap": 6.11,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 25.9,
+      "actual_bin": 26,
+      "result": "WIN",
+      "pnl": 17.76,
+      "bankroll": 173.57,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-03-09",
+      "bin": "20\u00b0C or higher",
+      "model_prob": 0.95,
+      "market_price": 0.0245,
+      "fill_price": 0.0246,
+      "edge": 0.9255,
+      "stake": 2.48,
+      "shares": 100.73,
+      "payout": 100.73,
+      "notional_cap": 2.48,
+      "liq_capped": true,
+      "regime": 1.0,
+      "actual_temp": 22.3,
+      "actual_bin": 22,
+      "result": "WIN",
+      "pnl": 96.28,
+      "bankroll": 269.85,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-03-11",
+      "bin": "11\u00b0C or higher",
+      "model_prob": 0.95,
+      "market_price": 0.0425,
+      "fill_price": 0.0427,
+      "edge": 0.9075,
+      "stake": 1.95,
+      "shares": 45.69,
+      "payout": 45.69,
+      "notional_cap": 5.08,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 16.0,
+      "actual_bin": 16,
+      "result": "WIN",
+      "pnl": 42.86,
+      "bankroll": 312.71,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-04-01",
+      "bin": "13\u00b0C or lower",
+      "model_prob": 0.95,
+      "market_price": 0.305,
+      "fill_price": 0.3065,
+      "edge": 0.645,
+      "stake": 11.53,
+      "shares": 37.63,
+      "payout": 37.63,
+      "notional_cap": 15.64,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 3.6,
+      "actual_bin": 4,
+      "result": "WIN",
+      "pnl": 25.57,
+      "bankroll": 338.29,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-04-03",
+      "bin": "15\u00b0C or lower",
+      "model_prob": 0.95,
+      "market_price": 0.0365,
+      "fill_price": 0.0367,
+      "edge": 0.9135,
+      "stake": 5.9,
+      "shares": 160.84,
+      "payout": 160.84,
+      "notional_cap": 5.9,
+      "liq_capped": true,
+      "regime": 1.0,
+      "actual_temp": 13.5,
+      "actual_bin": 14,
+      "result": "WIN",
+      "pnl": 151.84,
+      "bankroll": 490.12,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-04-04",
+      "bin": "18\u00b0C",
+      "model_prob": 0.2836,
+      "market_price": 0.04,
+      "fill_price": 0.0402,
+      "edge": 0.2436,
+      "stake": 0.9,
+      "shares": 22.28,
+      "payout": 0.0,
+      "notional_cap": 8.95,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 21.5,
+      "actual_bin": 22,
+      "result": "LOSS",
+      "pnl": -0.9,
+      "bankroll": 489.23,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-04-06",
+      "bin": "16\u00b0C to 17\u00b0C",
+      "model_prob": 0.4946,
+      "market_price": 0.044,
+      "fill_price": 0.0442,
+      "edge": 0.4506,
+      "stake": 1.82,
+      "shares": 41.13,
+      "payout": 0.0,
+      "notional_cap": 9.37,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 20.1,
+      "actual_bin": 20,
+      "result": "LOSS",
+      "pnl": -1.82,
+      "bankroll": 487.41,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-04-11",
+      "bin": "18\u00b0C or lower",
+      "model_prob": 0.95,
+      "market_price": 0.0335,
+      "fill_price": 0.0337,
+      "edge": 0.9165,
+      "stake": 2.81,
+      "shares": 83.34,
+      "payout": 83.34,
+      "notional_cap": 8.14,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 16.0,
+      "actual_bin": 16,
+      "result": "WIN",
+      "pnl": 78.93,
+      "bankroll": 566.34,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-05-09",
+      "bin": "22\u00b0C or higher",
+      "model_prob": 0.95,
+      "market_price": 0.219,
+      "fill_price": 0.2201,
+      "edge": 0.731,
+      "stake": 17.0,
+      "shares": 77.24,
+      "payout": 77.24,
+      "notional_cap": 24.19,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 22.4,
+      "actual_bin": 22,
+      "result": "WIN",
+      "pnl": 59.03,
+      "bankroll": 625.37,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-05-10",
+      "bin": "20\u00b0C to 21\u00b0C",
+      "model_prob": 0.7728,
+      "market_price": 0.2,
+      "fill_price": 0.201,
+      "edge": 0.5728,
+      "stake": 13.43,
+      "shares": 66.83,
+      "payout": 0.0,
+      "notional_cap": 25.53,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 17.0,
+      "actual_bin": 17,
+      "result": "LOSS",
+      "pnl": -13.43,
+      "bankroll": 611.94,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-05-10",
+      "bin": "21\u00b0C to 22\u00b0C",
+      "model_prob": 0.754,
+      "market_price": 0.55,
+      "fill_price": 0.5527,
+      "edge": 0.204,
+      "stake": 12.87,
+      "shares": 23.29,
+      "payout": 0.0,
+      "notional_cap": 30.6,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 17.0,
+      "actual_bin": 17,
+      "result": "LOSS",
+      "pnl": -12.87,
+      "bankroll": 599.06,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-06-04",
+      "bin": "16\u00b0C to 17\u00b0C",
+      "model_prob": 0.4866,
+      "market_price": 0.0415,
+      "fill_price": 0.0417,
+      "edge": 0.4451,
+      "stake": 2.07,
+      "shares": 49.75,
+      "payout": 49.75,
+      "notional_cap": 11.14,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 16.4,
+      "actual_bin": 16,
+      "result": "WIN",
+      "pnl": 46.72,
+      "bankroll": 645.78,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-06-04",
+      "bin": "17\u00b0C to 18\u00b0C",
+      "model_prob": 0.732,
+      "market_price": 0.41,
+      "fill_price": 0.412,
+      "edge": 0.322,
+      "stake": 15.98,
+      "shares": 38.79,
+      "payout": 0.0,
+      "notional_cap": 32.29,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 16.4,
+      "actual_bin": 16,
+      "result": "LOSS",
+      "pnl": -15.98,
+      "bankroll": 629.8,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-06-06",
+      "bin": "17\u00b0C to 18\u00b0C",
+      "model_prob": 0.7518,
+      "market_price": 0.295,
+      "fill_price": 0.2965,
+      "edge": 0.4568,
+      "stake": 31.23,
+      "shares": 105.33,
+      "payout": 0.0,
+      "notional_cap": 31.23,
+      "liq_capped": true,
+      "regime": 0.5,
+      "actual_temp": 21.7,
+      "actual_bin": 22,
+      "result": "LOSS",
+      "pnl": -31.23,
+      "bankroll": 598.57,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-06-07",
+      "bin": "19\u00b0C or higher",
+      "model_prob": 0.95,
+      "market_price": 0.055,
+      "fill_price": 0.0553,
+      "edge": 0.895,
+      "stake": 11.05,
+      "shares": 199.9,
+      "payout": 199.9,
+      "notional_cap": 12.81,
+      "liq_capped": false,
+      "regime": 0.5,
+      "actual_temp": 22.9,
+      "actual_bin": 23,
+      "result": "WIN",
+      "pnl": 185.07,
+      "bankroll": 783.64,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-06-08",
+      "bin": "21\u00b0C or higher",
+      "model_prob": 0.95,
+      "market_price": 0.0515,
+      "fill_price": 0.0518,
+      "edge": 0.8985,
+      "stake": 6.8,
+      "shares": 131.36,
+      "payout": 131.36,
+      "notional_cap": 16.23,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 24.5,
+      "actual_bin": 24,
+      "result": "WIN",
+      "pnl": 122.07,
+      "bankroll": 905.71,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-06-10",
+      "bin": "21\u00b0C to 22\u00b0C",
+      "model_prob": 0.6441,
+      "market_price": 0.22,
+      "fill_price": 0.2211,
+      "edge": 0.4241,
+      "stake": 38.78,
+      "shares": 175.4,
+      "payout": 175.4,
+      "notional_cap": 38.78,
+      "liq_capped": true,
+      "regime": 1.0,
+      "actual_temp": 20.9,
+      "actual_bin": 21,
+      "result": "WIN",
+      "pnl": 133.88,
+      "bankroll": 1039.6,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-06-10",
+      "bin": "21\u00b0C or lower",
+      "model_prob": 0.2298,
+      "market_price": 0.05,
+      "fill_price": 0.0502,
+      "edge": 0.1798,
+      "stake": 7.01,
+      "shares": 139.52,
+      "payout": 139.52,
+      "notional_cap": 21.22,
+      "liq_capped": false,
+      "regime": 1.0,
+      "actual_temp": 20.9,
+      "actual_bin": 21,
+      "result": "WIN",
+      "pnl": 129.86,
+      "bankroll": 1169.45,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-06-10",
+      "bin": "23\u00b0C to 24\u00b0C",
+      "model_prob": 0.3262,
+      "market_price": 0.15,
+      "fill_price": 0.1507,
+      "edge": 0.1762,
+      "stake": 23.18,
+      "shares": 153.75,
+      "payout": 0.0,
+      "notional_cap": 41.35,
+      "liq_capped": false,
+      "regime": 1.0,
+      "actual_temp": 20.9,
+      "actual_bin": 21,
+      "result": "LOSS",
+      "pnl": -23.18,
+      "bankroll": 1146.28,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-07-03",
+      "bin": "9C",
+      "model_prob": 0.2716,
+      "market_price": 0.0284,
+      "fill_price": 0.0285,
+      "edge": 0.2432,
+      "stake": 1.48,
+      "shares": 52.02,
+      "payout": 0.0,
+      "notional_cap": 17.62,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 16.9,
+      "actual_bin": 17,
+      "result": "LOSS",
+      "pnl": -1.48,
+      "bankroll": 1144.79,
+      "source": "simulated"
+    },
+    {
+      "date": "2025-07-05",
+      "bin": "20\u00b0C or lower",
+      "model_prob": 0.95,
+      "market_price": 0.15,
+      "fill_price": 0.1507,
+      "edge": 0.8,
+      "stake": 40.47,
+      "shares": 268.49,
+      "payout": 268.49,
+      "notional_cap": 40.47,
+      "liq_capped": true,
+      "regime": 0.5,
+      "actual_temp": 17.1,
+      "actual_bin": 17,
+      "result": "WIN",
+      "pnl": 223.45,
+      "bankroll": 1368.25,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-07-06",
+      "bin": "19\u00b0C to 20\u00b0C",
+      "model_prob": 0.3922,
+      "market_price": 0.0675,
+      "fill_price": 0.0678,
+      "edge": 0.3247,
+      "stake": 22.49,
+      "shares": 331.51,
+      "payout": 0.0,
+      "notional_cap": 32.45,
+      "liq_capped": false,
+      "regime": 1.0,
+      "actual_temp": 18.1,
+      "actual_bin": 18,
+      "result": "LOSS",
+      "pnl": -22.49,
+      "bankroll": 1345.76,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-07-07",
+      "bin": "20\u00b0C to 21\u00b0C",
+      "model_prob": 0.8021,
+      "market_price": 0.325,
+      "fill_price": 0.3266,
+      "edge": 0.4771,
+      "stake": 67.29,
+      "shares": 206.01,
+      "payout": 0.0,
+      "notional_cap": 67.29,
+      "liq_capped": false,
+      "regime": 1.0,
+      "actual_temp": 22.4,
+      "actual_bin": 22,
+      "result": "LOSS",
+      "pnl": -67.29,
+      "bankroll": 1278.47,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-07-08",
+      "bin": "23\u00b0C to 24\u00b0C",
+      "model_prob": 0.8521,
+      "market_price": 0.35,
+      "fill_price": 0.3517,
+      "edge": 0.5021,
+      "stake": 42.12,
+      "shares": 119.75,
+      "payout": 0.0,
+      "notional_cap": 63.92,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 24.9,
+      "actual_bin": 25,
+      "result": "LOSS",
+      "pnl": -42.12,
+      "bankroll": 1236.35,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-07-08",
+      "bin": "24\u00b0C to 25\u00b0C",
+      "model_prob": 0.5554,
+      "market_price": 0.3,
+      "fill_price": 0.3015,
+      "edge": 0.2554,
+      "stake": 17.76,
+      "shares": 58.91,
+      "payout": 58.91,
+      "notional_cap": 61.82,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 24.9,
+      "actual_bin": 25,
+      "result": "WIN",
+      "pnl": 40.33,
+      "bankroll": 1276.67,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-07-08",
+      "bin": "22\u00b0C to 23\u00b0C",
+      "model_prob": 0.4408,
+      "market_price": 0.275,
+      "fill_price": 0.2764,
+      "edge": 0.1658,
+      "stake": 10.91,
+      "shares": 39.49,
+      "payout": 0.0,
+      "notional_cap": 61.12,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 24.9,
+      "actual_bin": 25,
+      "result": "LOSS",
+      "pnl": -10.91,
+      "bankroll": 1265.76,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-07-09",
+      "bin": "24\u00b0C",
+      "model_prob": 0.3864,
+      "market_price": 0.03,
+      "fill_price": 0.0301,
+      "edge": 0.3564,
+      "stake": 2.54,
+      "shares": 84.17,
+      "payout": 0.0,
+      "notional_cap": 20.01,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 24.9,
+      "actual_bin": 25,
+      "result": "LOSS",
+      "pnl": -2.54,
+      "bankroll": 1263.22,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-07-09",
+      "bin": "25\u00b0C to 26\u00b0C",
+      "model_prob": 0.446,
+      "market_price": 0.22,
+      "fill_price": 0.2211,
+      "edge": 0.226,
+      "stake": 11.78,
+      "shares": 53.26,
+      "payout": 53.26,
+      "notional_cap": 54.09,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 24.9,
+      "actual_bin": 25,
+      "result": "WIN",
+      "pnl": 40.66,
+      "bankroll": 1303.88,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-08-01",
+      "bin": "18\u00b0C or lower",
+      "model_prob": 0.95,
+      "market_price": 0.03,
+      "fill_price": 0.0301,
+      "edge": 0.92,
+      "stake": 6.75,
+      "shares": 223.8,
+      "payout": 223.8,
+      "notional_cap": 20.62,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 3.7,
+      "actual_bin": 4,
+      "result": "WIN",
+      "pnl": 212.71,
+      "bankroll": 1516.59,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-08-02",
+      "bin": "20\u00b0C or lower",
+      "model_prob": 0.95,
+      "market_price": 0.0535,
+      "fill_price": 0.0538,
+      "edge": 0.8965,
+      "stake": 13.64,
+      "shares": 253.66,
+      "payout": 253.66,
+      "notional_cap": 32.02,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 6.1,
+      "actual_bin": 6,
+      "result": "WIN",
+      "pnl": 235.22,
+      "bankroll": 1751.81,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-08-03",
+      "bin": "21\u00b0C or lower",
+      "model_prob": 0.95,
+      "market_price": 0.0405,
+      "fill_price": 0.0407,
+      "edge": 0.9095,
+      "stake": 12.1,
+      "shares": 297.25,
+      "payout": 297.25,
+      "notional_cap": 32.18,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 17.1,
+      "actual_bin": 17,
+      "result": "WIN",
+      "pnl": 279.45,
+      "bankroll": 2031.26,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-08-07",
+      "bin": "21\u00b0C to 22\u00b0C",
+      "model_prob": 0.8383,
+      "market_price": 0.12,
+      "fill_price": 0.1206,
+      "edge": 0.7183,
+      "stake": 32.83,
+      "shares": 272.2,
+      "payout": 0.0,
+      "notional_cap": 64.23,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 25.2,
+      "actual_bin": 25,
+      "result": "LOSS",
+      "pnl": -32.83,
+      "bankroll": 1998.43,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-08-07",
+      "bin": "20\u00b0C to 21\u00b0C",
+      "model_prob": 0.414,
+      "market_price": 0.122,
+      "fill_price": 0.1226,
+      "edge": 0.292,
+      "stake": 13.35,
+      "shares": 108.85,
+      "payout": 0.0,
+      "notional_cap": 63.72,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 25.2,
+      "actual_bin": 25,
+      "result": "LOSS",
+      "pnl": -13.35,
+      "bankroll": 1985.09,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-08-08",
+      "bin": "26\u00b0C to 27\u00b0C",
+      "model_prob": 0.6846,
+      "market_price": 0.1835,
+      "fill_price": 0.1844,
+      "edge": 0.5011,
+      "stake": 34.23,
+      "shares": 185.59,
+      "payout": 185.59,
+      "notional_cap": 77.63,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 26.5,
+      "actual_bin": 26,
+      "result": "WIN",
+      "pnl": 148.33,
+      "bankroll": 2133.42,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-08-08",
+      "bin": "25\u00b0C to 26\u00b0C",
+      "model_prob": 0.8557,
+      "market_price": 0.47,
+      "fill_price": 0.4723,
+      "edge": 0.3857,
+      "stake": 72.52,
+      "shares": 153.53,
+      "payout": 153.53,
+      "notional_cap": 106.67,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 26.5,
+      "actual_bin": 26,
+      "result": "WIN",
+      "pnl": 79.39,
+      "bankroll": 2212.81,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-08-09",
+      "bin": "26\u00b0C",
+      "model_prob": 0.6004,
+      "market_price": 0.41,
+      "fill_price": 0.412,
+      "edge": 0.1904,
+      "stake": 64.77,
+      "shares": 157.2,
+      "payout": 0.0,
+      "notional_cap": 110.64,
+      "liq_capped": false,
+      "regime": 0.5,
+      "actual_temp": 21.6,
+      "actual_bin": 22,
+      "result": "LOSS",
+      "pnl": -64.77,
+      "bankroll": 2148.03,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-09-04",
+      "bin": "17\u00b0C",
+      "model_prob": 0.4884,
+      "market_price": 0.0255,
+      "fill_price": 0.0256,
+      "edge": 0.4629,
+      "stake": 4.75,
+      "shares": 185.53,
+      "payout": 0.0,
+      "notional_cap": 31.31,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 14.8,
+      "actual_bin": 15,
+      "result": "LOSS",
+      "pnl": -4.75,
+      "bankroll": 2143.28,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-09-04",
+      "bin": "18\u00b0C",
+      "model_prob": 0.4884,
+      "market_price": 0.055,
+      "fill_price": 0.0553,
+      "edge": 0.4334,
+      "stake": 9.58,
+      "shares": 173.32,
+      "payout": 0.0,
+      "notional_cap": 45.88,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 14.8,
+      "actual_bin": 15,
+      "result": "LOSS",
+      "pnl": -9.58,
+      "bankroll": 2133.7,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-09-06",
+      "bin": "21\u00b0C to 22\u00b0C",
+      "model_prob": 0.6628,
+      "market_price": 0.14,
+      "fill_price": 0.1407,
+      "edge": 0.5228,
+      "stake": 72.88,
+      "shares": 517.98,
+      "payout": 517.98,
+      "notional_cap": 72.88,
+      "liq_capped": true,
+      "regime": 1.0,
+      "actual_temp": 21.9,
+      "actual_bin": 22,
+      "result": "WIN",
+      "pnl": 436.2,
+      "bankroll": 2569.9,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-09-07",
+      "bin": "23\u00b0C to 24\u00b0C",
+      "model_prob": 0.8011,
+      "market_price": 0.32,
+      "fill_price": 0.3216,
+      "edge": 0.4811,
+      "stake": 128.49,
+      "shares": 399.55,
+      "payout": 0.0,
+      "notional_cap": 128.49,
+      "liq_capped": false,
+      "regime": 0.5,
+      "actual_temp": 27.3,
+      "actual_bin": 27,
+      "result": "LOSS",
+      "pnl": -128.49,
+      "bankroll": 2441.4,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-09-07",
+      "bin": "22\u00b0C to 23\u00b0C",
+      "model_prob": 0.4452,
+      "market_price": 0.105,
+      "fill_price": 0.1055,
+      "edge": 0.3402,
+      "stake": 32.7,
+      "shares": 309.91,
+      "payout": 0.0,
+      "notional_cap": 72.22,
+      "liq_capped": false,
+      "regime": 0.5,
+      "actual_temp": 27.3,
+      "actual_bin": 27,
+      "result": "LOSS",
+      "pnl": -32.7,
+      "bankroll": 2408.7,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-09-08",
+      "bin": "23\u00b0C or higher",
+      "model_prob": 0.95,
+      "market_price": 0.024,
+      "fill_price": 0.0241,
+      "edge": 0.926,
+      "stake": 20.07,
+      "shares": 832.26,
+      "payout": 832.26,
+      "notional_cap": 34.06,
+      "liq_capped": false,
+      "regime": 0.5,
+      "actual_temp": 26.6,
+      "actual_bin": 27,
+      "result": "WIN",
+      "pnl": 795.94,
+      "bankroll": 3204.64,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-09-09",
+      "bin": "23\u00b0C or higher",
+      "model_prob": 0.95,
+      "market_price": 0.026,
+      "fill_price": 0.0261,
+      "edge": 0.924,
+      "stake": 28.87,
+      "shares": 1104.88,
+      "payout": 0.0,
+      "notional_cap": 47.17,
+      "liq_capped": false,
+      "regime": 0.5,
+      "actual_temp": 21.2,
+      "actual_bin": 21,
+      "result": "LOSS",
+      "pnl": -28.87,
+      "bankroll": 3175.77,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-10-01",
+      "bin": "16\u00b0C or lower",
+      "model_prob": 0.95,
+      "market_price": 0.023,
+      "fill_price": 0.0231,
+      "edge": 0.927,
+      "stake": 12.7,
+      "shares": 549.24,
+      "payout": 549.24,
+      "notional_cap": 43.97,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 2.1,
+      "actual_bin": 2,
+      "result": "WIN",
+      "pnl": 525.82,
+      "bankroll": 3701.58,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-10-10",
+      "bin": "18\u00b0C",
+      "model_prob": 0.5435,
+      "market_price": 0.16,
+      "fill_price": 0.1608,
+      "edge": 0.3835,
+      "stake": 42.59,
+      "shares": 264.87,
+      "payout": 0.0,
+      "notional_cap": 135.16,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 15.5,
+      "actual_bin": 16,
+      "result": "LOSS",
+      "pnl": -42.59,
+      "bankroll": 3658.99,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-10-11",
+      "bin": "15\u00b0C to 16\u00b0C",
+      "model_prob": 0.95,
+      "market_price": 0.35,
+      "fill_price": 0.3517,
+      "edge": 0.6,
+      "stake": 144.07,
+      "shares": 409.59,
+      "payout": 0.0,
+      "notional_cap": 182.95,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 13.9,
+      "actual_bin": 14,
+      "result": "LOSS",
+      "pnl": -144.07,
+      "bankroll": 3514.92,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-10-12",
+      "bin": "13\u00b0C to 14\u00b0C",
+      "model_prob": 0.9455,
+      "market_price": 0.109,
+      "fill_price": 0.1095,
+      "edge": 0.8365,
+      "stake": 60.09,
+      "shares": 548.57,
+      "payout": 548.57,
+      "notional_cap": 105.93,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 13.2,
+      "actual_bin": 13,
+      "result": "WIN",
+      "pnl": 478.71,
+      "bankroll": 3993.63,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-10-12",
+      "bin": "14\u00b0C to 15\u00b0C",
+      "model_prob": 0.5191,
+      "market_price": 0.27,
+      "fill_price": 0.2713,
+      "edge": 0.2491,
+      "stake": 50.37,
+      "shares": 185.62,
+      "payout": 0.0,
+      "notional_cap": 189.43,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 13.2,
+      "actual_bin": 13,
+      "result": "LOSS",
+      "pnl": -50.37,
+      "bankroll": 3943.26,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-11-05",
+      "bin": "20\u00b0C or higher",
+      "model_prob": 0.95,
+      "market_price": 0.0315,
+      "fill_price": 0.0317,
+      "edge": 0.9185,
+      "stake": 21.39,
+      "shares": 675.73,
+      "payout": 675.73,
+      "notional_cap": 63.89,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 25.7,
+      "actual_bin": 26,
+      "result": "WIN",
+      "pnl": 641.25,
+      "bankroll": 4584.51,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-11-09",
+      "bin": "17\u00b0C or higher",
+      "model_prob": 0.95,
+      "market_price": 0.039,
+      "fill_price": 0.0392,
+      "edge": 0.911,
+      "stake": 30.54,
+      "shares": 779.2,
+      "payout": 779.2,
+      "notional_cap": 82.65,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 18.8,
+      "actual_bin": 19,
+      "result": "WIN",
+      "pnl": 733.68,
+      "bankroll": 5318.19,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-11-10",
+      "bin": "16\u00b0C or higher",
+      "model_prob": 0.95,
+      "market_price": 0.0405,
+      "fill_price": 0.0407,
+      "edge": 0.9095,
+      "stake": 97.7,
+      "shares": 2400.38,
+      "payout": 2400.38,
+      "notional_cap": 97.7,
+      "liq_capped": true,
+      "regime": 1.0,
+      "actual_temp": 16.4,
+      "actual_bin": 16,
+      "result": "WIN",
+      "pnl": 2256.62,
+      "bankroll": 7574.82,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-11-11",
+      "bin": "17\u00b0C",
+      "model_prob": 0.4644,
+      "market_price": 0.085,
+      "fill_price": 0.0854,
+      "edge": 0.3794,
+      "stake": 183.2,
+      "shares": 2144.52,
+      "payout": 0.0,
+      "notional_cap": 201.6,
+      "liq_capped": false,
+      "regime": 1.0,
+      "actual_temp": 15.0,
+      "actual_bin": 15,
+      "result": "LOSS",
+      "pnl": -183.2,
+      "bankroll": 7391.62,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-12-03",
+      "bin": "5C",
+      "model_prob": 0.2563,
+      "market_price": 0.0456,
+      "fill_price": 0.0458,
+      "edge": 0.2107,
+      "stake": 53.23,
+      "shares": 1162.12,
+      "payout": 0.0,
+      "notional_cap": 144.05,
+      "liq_capped": false,
+      "regime": 1.0,
+      "actual_temp": 9.4,
+      "actual_bin": 9,
+      "result": "LOSS",
+      "pnl": -53.23,
+      "bankroll": 7338.39,
+      "source": "simulated"
+    },
+    {
+      "date": "2025-12-05",
+      "bin": "12\u00b0C or higher",
+      "model_prob": 0.95,
+      "market_price": 0.0245,
+      "fill_price": 0.0246,
+      "edge": 0.9255,
+      "stake": 31.2,
+      "shares": 1267.1,
+      "payout": 1267.1,
+      "notional_cap": 104.86,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 23.9,
+      "actual_bin": 24,
+      "result": "WIN",
+      "pnl": 1211.19,
+      "bankroll": 8549.58,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-12-07",
+      "bin": "18\u00b0C or higher",
+      "model_prob": 0.95,
+      "market_price": 0.3575,
+      "fill_price": 0.3593,
+      "edge": 0.5925,
+      "stake": 339.56,
+      "shares": 945.08,
+      "payout": 945.08,
+      "notional_cap": 427.48,
+      "liq_capped": false,
+      "regime": 0.25,
+      "actual_temp": 31.6,
+      "actual_bin": 32,
+      "result": "WIN",
+      "pnl": 593.41,
+      "bankroll": 9142.99,
+      "source": "polymarket_mid"
+    },
+    {
+      "date": "2025-12-12",
+      "bin": "14\u00b0C",
+      "model_prob": 0.3564,
+      "market_price": 0.089,
+      "fill_price": 0.0894,
+      "edge": 0.2674,
+      "stake": 81.6,
+      "shares": 912.3,
+      "payout": 0.0,
+      "notional_cap": 249.0,
+      "liq_capped": false,
+      "regime": 0.5,
+      "actual_temp": 12.3,
+      "actual_bin": 12,
+      "result": "LOSS",
+      "pnl": -81.6,
+      "bankroll": 9061.39,
+      "source": "polymarket_mid"
+    }
+  ],
+  "daily_bankroll": [
+    {
+      "date": "2025-01-01",
+      "bankroll": 100.0
+    },
+    {
+      "date": "2025-01-02",
+      "bankroll": 100.0
+    },
+    {
+      "date": "2025-01-03",
+      "bankroll": 100.0
+    },
+    {
+      "date": "2025-01-04",
+      "bankroll": 100.0
+    },
+    {
+      "date": "2025-01-05",
+      "bankroll": 100.0
+    },
+    {
+      "date": "2025-01-06",
+      "bankroll": 100.0
+    },
+    {
+      "date": "2025-01-07",
+      "bankroll": 100.0
+    },
+    {
+      "date": "2025-01-08",
+      "bankroll": 100.0
+    },
+    {
+      "date": "2025-01-09",
+      "bankroll": 100.0
+    },
+    {
+      "date": "2025-01-10",
+      "bankroll": 100.0
+    },
+    {
+      "date": "2025-01-11",
+      "bankroll": 100.0
+    },
+    {
+      "date": "2025-01-12",
+      "bankroll": 100.0
+    },
+    {
+      "date": "2025-02-01",
+      "bankroll": 100.0
+    },
+    {
+      "date": "2025-02-02",
+      "bankroll": 98.98
+    },
+    {
+      "date": "2025-02-03",
+      "bankroll": 101.23
+    },
+    {
+      "date": "2025-02-04",
+      "bankroll": 98.66
+    },
+    {
+      "date": "2025-02-05",
+      "bankroll": 98.66
+    },
+    {
+      "date": "2025-02-06",
+      "bankroll": 98.66
+    },
+    {
+      "date": "2025-02-07",
+      "bankroll": 98.66
+    },
+    {
+      "date": "2025-02-08",
+      "bankroll": 98.66
+    },
+    {
+      "date": "2025-02-09",
+      "bankroll": 98.66
+    },
+    {
+      "date": "2025-02-10",
+      "bankroll": 98.66
+    },
+    {
+      "date": "2025-02-11",
+      "bankroll": 98.66
+    },
+    {
+      "date": "2025-02-12",
+      "bankroll": 98.66
+    },
+    {
+      "date": "2025-03-01",
+      "bankroll": 97.61
+    },
+    {
+      "date": "2025-03-02",
+      "bankroll": 97.61
+    },
+    {
+      "date": "2025-03-03",
+      "bankroll": 90.25
+    },
+    {
+      "date": "2025-03-04",
+      "bankroll": 101.15
+    },
+    {
+      "date": "2025-03-05",
+      "bankroll": 121.03
+    },
+    {
+      "date": "2025-03-06",
+      "bankroll": 155.81
+    },
+    {
+      "date": "2025-03-07",
+      "bankroll": 173.57
+    },
+    {
+      "date": "2025-03-08",
+      "bankroll": 173.57
+    },
+    {
+      "date": "2025-03-09",
+      "bankroll": 269.85
+    },
+    {
+      "date": "2025-03-10",
+      "bankroll": 269.85
+    },
+    {
+      "date": "2025-03-11",
+      "bankroll": 312.71
+    },
+    {
+      "date": "2025-03-12",
+      "bankroll": 312.71
+    },
+    {
+      "date": "2025-04-01",
+      "bankroll": 338.29
+    },
+    {
+      "date": "2025-04-02",
+      "bankroll": 338.29
+    },
+    {
+      "date": "2025-04-03",
+      "bankroll": 490.12
+    },
+    {
+      "date": "2025-04-04",
+      "bankroll": 489.23
+    },
+    {
+      "date": "2025-04-05",
+      "bankroll": 489.23
+    },
+    {
+      "date": "2025-04-06",
+      "bankroll": 487.41
+    },
+    {
+      "date": "2025-04-07",
+      "bankroll": 487.41
+    },
+    {
+      "date": "2025-04-08",
+      "bankroll": 487.41
+    },
+    {
+      "date": "2025-04-09",
+      "bankroll": 487.41
+    },
+    {
+      "date": "2025-04-10",
+      "bankroll": 487.41
+    },
+    {
+      "date": "2025-04-11",
+      "bankroll": 566.34
+    },
+    {
+      "date": "2025-04-12",
+      "bankroll": 566.34
+    },
+    {
+      "date": "2025-05-01",
+      "bankroll": 566.34
+    },
+    {
+      "date": "2025-05-02",
+      "bankroll": 566.34
+    },
+    {
+      "date": "2025-05-03",
+      "bankroll": 566.34
+    },
+    {
+      "date": "2025-05-04",
+      "bankroll": 566.34
+    },
+    {
+      "date": "2025-05-05",
+      "bankroll": 566.34
+    },
+    {
+      "date": "2025-05-06",
+      "bankroll": 566.34
+    },
+    {
+      "date": "2025-05-07",
+      "bankroll": 566.34
+    },
+    {
+      "date": "2025-05-08",
+      "bankroll": 566.34
+    },
+    {
+      "date": "2025-05-09",
+      "bankroll": 625.37
+    },
+    {
+      "date": "2025-05-10",
+      "bankroll": 599.06
+    },
+    {
+      "date": "2025-05-11",
+      "bankroll": 599.06
+    },
+    {
+      "date": "2025-05-12",
+      "bankroll": 599.06
+    },
+    {
+      "date": "2025-06-01",
+      "bankroll": 599.06
+    },
+    {
+      "date": "2025-06-02",
+      "bankroll": 599.06
+    },
+    {
+      "date": "2025-06-03",
+      "bankroll": 599.06
+    },
+    {
+      "date": "2025-06-04",
+      "bankroll": 629.8
+    },
+    {
+      "date": "2025-06-05",
+      "bankroll": 629.8
+    },
+    {
+      "date": "2025-06-06",
+      "bankroll": 598.57
+    },
+    {
+      "date": "2025-06-07",
+      "bankroll": 783.64
+    },
+    {
+      "date": "2025-06-08",
+      "bankroll": 905.71
+    },
+    {
+      "date": "2025-06-09",
+      "bankroll": 905.71
+    },
+    {
+      "date": "2025-06-10",
+      "bankroll": 1146.28
+    },
+    {
+      "date": "2025-06-11",
+      "bankroll": 1146.28
+    },
+    {
+      "date": "2025-06-12",
+      "bankroll": 1146.28
+    },
+    {
+      "date": "2025-07-01",
+      "bankroll": 1146.28
+    },
+    {
+      "date": "2025-07-02",
+      "bankroll": 1146.28
+    },
+    {
+      "date": "2025-07-03",
+      "bankroll": 1144.79
+    },
+    {
+      "date": "2025-07-04",
+      "bankroll": 1144.79
+    },
+    {
+      "date": "2025-07-05",
+      "bankroll": 1368.25
+    },
+    {
+      "date": "2025-07-06",
+      "bankroll": 1345.76
+    },
+    {
+      "date": "2025-07-07",
+      "bankroll": 1278.47
+    },
+    {
+      "date": "2025-07-08",
+      "bankroll": 1265.76
+    },
+    {
+      "date": "2025-07-09",
+      "bankroll": 1303.88
+    },
+    {
+      "date": "2025-07-10",
+      "bankroll": 1303.88
+    },
+    {
+      "date": "2025-07-11",
+      "bankroll": 1303.88
+    },
+    {
+      "date": "2025-07-12",
+      "bankroll": 1303.88
+    },
+    {
+      "date": "2025-08-01",
+      "bankroll": 1516.59
+    },
+    {
+      "date": "2025-08-02",
+      "bankroll": 1751.81
+    },
+    {
+      "date": "2025-08-03",
+      "bankroll": 2031.26
+    },
+    {
+      "date": "2025-08-04",
+      "bankroll": 2031.26
+    },
+    {
+      "date": "2025-08-05",
+      "bankroll": 2031.26
+    },
+    {
+      "date": "2025-08-06",
+      "bankroll": 2031.26
+    },
+    {
+      "date": "2025-08-07",
+      "bankroll": 1985.09
+    },
+    {
+      "date": "2025-08-08",
+      "bankroll": 2212.81
+    },
+    {
+      "date": "2025-08-09",
+      "bankroll": 2148.03
+    },
+    {
+      "date": "2025-08-10",
+      "bankroll": 2148.03
+    },
+    {
+      "date": "2025-08-11",
+      "bankroll": 2148.03
+    },
+    {
+      "date": "2025-08-12",
+      "bankroll": 2148.03
+    },
+    {
+      "date": "2025-09-01",
+      "bankroll": 2148.03
+    },
+    {
+      "date": "2025-09-02",
+      "bankroll": 2148.03
+    },
+    {
+      "date": "2025-09-03",
+      "bankroll": 2148.03
+    },
+    {
+      "date": "2025-09-04",
+      "bankroll": 2133.7
+    },
+    {
+      "date": "2025-09-05",
+      "bankroll": 2133.7
+    },
+    {
+      "date": "2025-09-06",
+      "bankroll": 2569.9
+    },
+    {
+      "date": "2025-09-07",
+      "bankroll": 2408.7
+    },
+    {
+      "date": "2025-09-08",
+      "bankroll": 3204.64
+    },
+    {
+      "date": "2025-09-09",
+      "bankroll": 3175.77
+    },
+    {
+      "date": "2025-09-10",
+      "bankroll": 3175.77
+    },
+    {
+      "date": "2025-09-11",
+      "bankroll": 3175.77
+    },
+    {
+      "date": "2025-09-12",
+      "bankroll": 3175.77
+    },
+    {
+      "date": "2025-10-01",
+      "bankroll": 3701.58
+    },
+    {
+      "date": "2025-10-02",
+      "bankroll": 3701.58
+    },
+    {
+      "date": "2025-10-03",
+      "bankroll": 3701.58
+    },
+    {
+      "date": "2025-10-04",
+      "bankroll": 3701.58
+    },
+    {
+      "date": "2025-10-05",
+      "bankroll": 3701.58
+    },
+    {
+      "date": "2025-10-06",
+      "bankroll": 3701.58
+    },
+    {
+      "date": "2025-10-07",
+      "bankroll": 3701.58
+    },
+    {
+      "date": "2025-10-08",
+      "bankroll": 3701.58
+    },
+    {
+      "date": "2025-10-09",
+      "bankroll": 3701.58
+    },
+    {
+      "date": "2025-10-10",
+      "bankroll": 3658.99
+    },
+    {
+      "date": "2025-10-11",
+      "bankroll": 3514.92
+    },
+    {
+      "date": "2025-10-12",
+      "bankroll": 3943.26
+    },
+    {
+      "date": "2025-11-01",
+      "bankroll": 3943.26
+    },
+    {
+      "date": "2025-11-02",
+      "bankroll": 3943.26
+    },
+    {
+      "date": "2025-11-03",
+      "bankroll": 3943.26
+    },
+    {
+      "date": "2025-11-04",
+      "bankroll": 3943.26
+    },
+    {
+      "date": "2025-11-05",
+      "bankroll": 4584.51
+    },
+    {
+      "date": "2025-11-06",
+      "bankroll": 4584.51
+    },
+    {
+      "date": "2025-11-07",
+      "bankroll": 4584.51
+    },
+    {
+      "date": "2025-11-08",
+      "bankroll": 4584.51
+    },
+    {
+      "date": "2025-11-09",
+      "bankroll": 5318.19
+    },
+    {
+      "date": "2025-11-10",
+      "bankroll": 7574.82
+    },
+    {
+      "date": "2025-11-11",
+      "bankroll": 7391.62
+    },
+    {
+      "date": "2025-11-12",
+      "bankroll": 7391.62
+    },
+    {
+      "date": "2025-12-01",
+      "bankroll": 7391.62
+    },
+    {
+      "date": "2025-12-02",
+      "bankroll": 7391.62
+    },
+    {
+      "date": "2025-12-03",
+      "bankroll": 7338.39
+    },
+    {
+      "date": "2025-12-04",
+      "bankroll": 7338.39
+    },
+    {
+      "date": "2025-12-05",
+      "bankroll": 8549.58
+    },
+    {
+      "date": "2025-12-06",
+      "bankroll": 8549.58
+    },
+    {
+      "date": "2025-12-07",
+      "bankroll": 9142.99
+    },
+    {
+      "date": "2025-12-08",
+      "bankroll": 9142.99
+    },
+    {
+      "date": "2025-12-09",
+      "bankroll": 9142.99
+    },
+    {
+      "date": "2025-12-10",
+      "bankroll": 9142.99
+    },
+    {
+      "date": "2025-12-11",
+      "bankroll": 9142.99
+    },
+    {
+      "date": "2025-12-12",
+      "bankroll": 9061.39
+    }
+  ],
+  "stats": {
+    "initial_bankroll": 100.0,
+    "total_trades": 65,
+    "trading_days": 52,
+    "avg_bets_per_day": 1.2,
+    "wins": 33,
+    "losses": 32,
+    "win_rate": 50.8,
+    "profitable_days": 30,
+    "losing_days": 22,
+    "profitable_days_pct": 57.7,
+    "model_hit_rate": 59.6,
+    "total_pnl": 8961.39,
+    "return_pct": 8961.4,
+    "avg_win": 305.76,
+    "avg_loss": -35.27,
+    "avg_stake": 33.0,
+    "avg_shares": 315.1,
+    "profit_factor": 8.94,
+    "max_drawdown_pct": 10.8,
+    "sharpe_ratio": 6.02,
+    "final_bankroll": 9061.39,
+    "fee_rate": 0.02,
+    "slippage_bps": 50,
+    "max_stake_pct": 5.0,
+    "max_notional_cap": 500.0,
+    "max_bets_per_day": 3,
+    "kelly_base": 0.5,
+    "regime_reduced_trades": 49,
+    "notional_capped_trades": 10
+  }
+}

@@ -1,0 +1,50 @@
+# Secrets - NEVER commit real credentials
+data/config.json
+
+# Claude / internal files
+CLAUDE.md
+.claude/
+to-do.md
+roadmap.md
+DEPLOYMENT.md
+nul
+image.png
+
+# Venv
+.venv313/
+
+# Temp / logs
+tmp/
+catboost_info/
+data/last_engine_run.log
+data/.last_status_alert
+
+# Live trade records
+data/live_trades.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environment
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+nul
+
+# Models (large files)
+models/*.pkl
+models/*.joblib

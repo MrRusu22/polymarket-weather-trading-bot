@@ -1,0 +1,224 @@
+{
+  "timestamp": "2026-02-06T23:15:52.241849+00:00",
+  "signals": {
+    "2026-02-06": {
+      "predictions": {
+        "p10": 6.791950847510259,
+        "p50": 9.1,
+        "p90": 9.380174818778473
+      },
+      "signals": [
+        {
+          "bin": "12\u00b0C",
+          "model_prob": 0.0084,
+          "market_price": 0.9995,
+          "edge": -0.9911,
+          "adjusted_edge": -1.9911,
+          "slippage_pct": 1.0,
+          "max_liquidity": 0,
+          "max_capacity": 0.0,
+          "signal": "-",
+          "adjusted_stake": 0
+        },
+        {
+          "bin": "13\u00b0C or higher",
+          "model_prob": 0.0004,
+          "market_price": 0.0005,
+          "edge": -0.0001,
+          "adjusted_edge": -7.9115,
+          "slippage_pct": 7.9114,
+          "max_liquidity": 3.0,
+          "max_capacity": 0.0,
+          "signal": "-",
+          "adjusted_stake": 0
+        }
+      ]
+    },
+    "2026-02-07": {
+      "predictions": {
+        "p10": 10.184876234277258,
+        "p50": 10.916878288701259,
+        "p90": 11.92629162083838
+      },
+      "signals": [
+        {
+          "bin": "10\u00b0C",
+          "model_prob": 0.2514,
+          "market_price": 0.3,
+          "edge": -0.0486,
+          "adjusted_edge": -0.1594,
+          "slippage_pct": 0.1107,
+          "max_liquidity": 9.57,
+          "max_capacity": 0.0,
+          "signal": "-",
+          "adjusted_stake": 0
+        },
+        {
+          "bin": "11\u00b0C",
+          "model_prob": 0.5343,
+          "market_price": 0.555,
+          "edge": -0.0207,
+          "adjusted_edge": -0.1023,
+          "slippage_pct": 0.0816,
+          "max_liquidity": 8.86,
+          "max_capacity": 0.0,
+          "signal": "-",
+          "adjusted_stake": 0
+        },
+        {
+          "bin": "12\u00b0C",
+          "model_prob": 0.1857,
+          "market_price": 0.095,
+          "edge": 0.0907,
+          "adjusted_edge": -1.4442,
+          "slippage_pct": 1.5349,
+          "max_liquidity": 1.2,
+          "max_capacity": 27.0,
+          "signal": "-",
+          "adjusted_stake": 8.59
+        },
+        {
+          "bin": "13\u00b0C or higher",
+          "model_prob": 0.01,
+          "market_price": 0.0175,
+          "edge": -0.0075,
+          "adjusted_edge": -3.9486,
+          "slippage_pct": 3.9411,
+          "max_liquidity": 0.31,
+          "max_capacity": 0.0,
+          "signal": "-",
+          "adjusted_stake": 0
+        },
+        {
+          "bin": "7\u00b0C or below",
+          "model_prob": 0.0,
+          "market_price": 0.001,
+          "edge": -0.001,
+          "adjusted_edge": -4.9416,
+          "slippage_pct": 4.9406,
+          "max_liquidity": 0.11,
+          "max_capacity": 0.0,
+          "signal": "-",
+          "adjusted_stake": 0
+        },
+        {
+          "bin": "8\u00b0C",
+          "model_prob": 0.0002,
+          "market_price": 0.006,
+          "edge": -0.0058,
+          "adjusted_edge": -3.624,
+          "slippage_pct": 3.6182,
+          "max_liquidity": 0.23,
+          "max_capacity": 0.0,
+          "signal": "-",
+          "adjusted_stake": 0
+        },
+        {
+          "bin": "9\u00b0C",
+          "model_prob": 0.0184,
+          "market_price": 0.075,
+          "edge": -0.0566,
+          "adjusted_edge": -0.302,
+          "slippage_pct": 0.2454,
+          "max_liquidity": 17.92,
+          "max_capacity": 0.0,
+          "signal": "-",
+          "adjusted_stake": 0
+        }
+      ]
+    },
+    "2026-02-08": {
+      "predictions": {
+        "p10": 9.828849101152814,
+        "p50": 10.81111111111111,
+        "p90": 11.466029613535444
+      },
+      "signals": [
+        {
+          "bin": "10\u00b0C",
+          "model_prob": 0.2931,
+          "market_price": 0.17,
+          "edge": 0.1231,
+          "adjusted_edge": -0.486,
+          "slippage_pct": 0.6092,
+          "max_liquidity": 7.81,
+          "max_capacity": 17.0,
+          "signal": "BLOCK",
+          "adjusted_stake": 10.44
+        },
+        {
+          "bin": "11\u00b0C",
+          "model_prob": 0.546,
+          "market_price": 0.425,
+          "edge": 0.121,
+          "adjusted_edge": -0.3094,
+          "slippage_pct": 0.4304,
+          "max_liquidity": 3.45,
+          "max_capacity": 7.0,
+          "signal": "BLOCK",
+          "adjusted_stake": 25.64
+        },
+        {
+          "bin": "12\u00b0C",
+          "model_prob": 0.1366,
+          "market_price": 0.275,
+          "edge": -0.1384,
+          "adjusted_edge": -0.4091,
+          "slippage_pct": 0.2707,
+          "max_liquidity": 1.65,
+          "max_capacity": 0.0,
+          "signal": "-",
+          "adjusted_stake": 0
+        },
+        {
+          "bin": "13\u00b0C",
+          "model_prob": 0.0041,
+          "market_price": 0.11,
+          "edge": -0.1059,
+          "adjusted_edge": -0.932,
+          "slippage_pct": 0.8262,
+          "max_liquidity": 3.8,
+          "max_capacity": 0.0,
+          "signal": "-",
+          "adjusted_stake": 0
+        },
+        {
+          "bin": "14\u00b0C or higher",
+          "model_prob": 0.0,
+          "market_price": 0.027,
+          "edge": -0.027,
+          "adjusted_edge": -3.1375,
+          "slippage_pct": 3.1106,
+          "max_liquidity": 4.9,
+          "max_capacity": 0.0,
+          "signal": "-",
+          "adjusted_stake": 0
+        },
+        {
+          "bin": "8\u00b0C or below",
+          "model_prob": 0.0002,
+          "market_price": 0.0055,
+          "edge": -0.0053,
+          "adjusted_edge": -25.7389,
+          "slippage_pct": 25.7335,
+          "max_liquidity": 0.03,
+          "max_capacity": 0.0,
+          "signal": "-",
+          "adjusted_stake": 0
+        },
+        {
+          "bin": "9\u00b0C",
+          "model_prob": 0.02,
+          "market_price": 0.022,
+          "edge": -0.002,
+          "adjusted_edge": -3.9152,
+          "slippage_pct": 3.9132,
+          "max_liquidity": 0.61,
+          "max_capacity": 0.0,
+          "signal": "-",
+          "adjusted_stake": 0
+        }
+      ]
+    }
+  }
+}

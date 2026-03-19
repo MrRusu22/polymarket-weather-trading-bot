@@ -1,0 +1,498 @@
+{
+  "bankroll": 1329.9300000000003,
+  "trades": [
+    {
+      "id": 1,
+      "timestamp": "2026-01-27T03:10:03.267313",
+      "target_date": "2026-01-28",
+      "bin": "9\u00b0C",
+      "model_prob": 0.6163,
+      "market_price": 0.48,
+      "value_gap": 0.1913,
+      "amount": 50.0,
+      "market_slug": "highest-temperature-in-london-on-january-28",
+      "status": "LOSS",
+      "result": 9.7,
+      "pnl": -50.0,
+      "actual_temp": 9.7
+    },
+    {
+      "id": 2,
+      "timestamp": "2026-01-27T21:18:27.856302",
+      "target_date": "2026-01-28",
+      "bin": "10\u00b0C",
+      "model_prob": 0.3675,
+      "model_p50": 9.34,
+      "market_price": 0.18,
+      "value_gap": 0.1875,
+      "market_slug": "highest-temperature-in-london-on-january-28",
+      "amount": 50.0,
+      "status": "WIN",
+      "result": 9.7,
+      "actual_temp": 9.7,
+      "pnl": 227.78
+    },
+    {
+      "id": 3,
+      "timestamp": "2026-01-27T21:18:37.246595",
+      "target_date": "2026-01-29",
+      "bin": "8\u00b0C",
+      "model_prob": 0.7083,
+      "model_p50": 7.98,
+      "market_price": 0.4,
+      "value_gap": 0.3083,
+      "market_slug": "highest-temperature-in-london-on-january-29",
+      "amount": 50.0,
+      "status": "LOSS",
+      "result": 7.2,
+      "actual_temp": 7.2,
+      "pnl": -50.0
+    },
+    {
+      "id": 4,
+      "timestamp": "2026-01-28T18:18:52.396848",
+      "target_date": "2026-01-29",
+      "bin": "7\u00b0C",
+      "model_prob": 0.7047,
+      "model_p50": 6.76,
+      "market_price": 0.585,
+      "value_gap": 0.1197,
+      "market_slug": "highest-temperature-in-london-on-january-29",
+      "amount": 50.0,
+      "status": "WIN",
+      "result": 7.2,
+      "actual_temp": 7.2,
+      "pnl": 35.47
+    },
+    {
+      "id": 5,
+      "timestamp": "2026-01-29T18:25:11.157936",
+      "target_date": "2026-01-31",
+      "bin": "11\u00b0C or higher",
+      "model_prob": 0.3668,
+      "model_p50": 10.29,
+      "market_price": 0.265,
+      "value_gap": 0.1018,
+      "market_slug": "highest-temperature-in-london-on-january-31",
+      "amount": 50.0,
+      "status": "WIN",
+      "result": 10.5,
+      "actual_temp": 10.5,
+      "pnl": 138.68
+    },
+    {
+      "id": 6,
+      "timestamp": "2026-01-30T15:15:28.248836",
+      "target_date": "2026-01-30",
+      "bin": "12\u00b0C or higher",
+      "model_prob": 0.2615,
+      "model_p50": 10.85,
+      "market_price": 0.046,
+      "value_gap": 0.2155,
+      "market_slug": "highest-temperature-in-london-on-january-30",
+      "amount": 51.39,
+      "status": "LOSS",
+      "result": 10.9,
+      "actual_temp": 10.9,
+      "pnl": -51.39
+    },
+    {
+      "id": 7,
+      "timestamp": "2026-01-31T11:58:23.203775",
+      "target_date": "2026-01-31",
+      "bin": "10\u00b0C",
+      "model_prob": 0.6057,
+      "model_p50": 10.07,
+      "market_price": 0.27,
+      "value_gap": 0.3357,
+      "market_slug": "highest-temperature-in-london-on-january-31",
+      "amount": 50,
+      "model_mae": 0.3305,
+      "top_features": [
+        {
+          "feature": "roll3_tmax",
+          "contribution": -2.825
+        },
+        {
+          "feature": "vis_proxy",
+          "contribution": -1.4466
+        },
+        {
+          "feature": "dewpoint",
+          "contribution": -0.5654
+        }
+      ],
+      "status": "LOSS",
+      "result": 10.5,
+      "actual_temp": 10.5,
+      "pnl": -50
+    },
+    {
+      "id": 8,
+      "timestamp": "2026-01-31T23:45:13.800735",
+      "target_date": "2026-02-02",
+      "bin": "8\u00b0C",
+      "trade_type": "BUY",
+      "model_prob": 0.5739,
+      "model_p50": 8.32,
+      "market_price": 0.34,
+      "value_gap": 0.2339,
+      "market_slug": "highest-temperature-in-london-on-february-2",
+      "amount": 48.82,
+      "model_mae": 0.3305,
+      "top_features": [
+        {
+          "feature": "roll3_tmax",
+          "contribution": -2.5459
+        },
+        {
+          "feature": "vis_proxy",
+          "contribution": -2.5301
+        },
+        {
+          "feature": "dewpoint",
+          "contribution": -1.1679
+        }
+      ],
+      "status": "WIN",
+      "result": 7.777777777777778,
+      "actual_temp": 7.777777777777778,
+      "pnl": 94.77,
+      "resolution_source": "Polymarket (Wunderground)"
+    },
+    {
+      "id": 9,
+      "timestamp": "2026-02-01T02:08:12.900675",
+      "target_date": "2026-02-02",
+      "bin": "8\u00b0C",
+      "trade_type": "TOPUP",
+      "model_prob": 0.5989,
+      "model_p50": 8.24,
+      "market_price": 0.375,
+      "value_gap": 0.2239,
+      "market_slug": "highest-temperature-in-london-on-february-2",
+      "amount": 4.43,
+      "model_mae": 0.3305,
+      "top_features": [
+        {
+          "feature": "vis_proxy",
+          "contribution": -2.6443
+        },
+        {
+          "feature": "roll3_tmax",
+          "contribution": -2.5961
+        },
+        {
+          "feature": "dewpoint",
+          "contribution": -1.1903
+        }
+      ],
+      "status": "WIN",
+      "result": 7.777777777777778,
+      "actual_temp": 7.777777777777778,
+      "pnl": 7.38,
+      "resolution_source": "Polymarket (Wunderground)"
+    },
+    {
+      "id": 10,
+      "timestamp": "2026-02-01T13:19:35.832693+00:00",
+      "target_date": "2026-02-01",
+      "bin": "9\u00b0C",
+      "trade_type": "BUY",
+      "model_prob": 0.4588,
+      "model_p50": 9.47,
+      "market_price": 0.1055,
+      "value_gap": 0.3533,
+      "market_slug": "highest-temperature-in-london-on-february-1",
+      "amount": 29.78,
+      "model_mae": 0.3305,
+      "top_features": [
+        {
+          "feature": "roll3_tmax",
+          "contribution": -2.6365
+        },
+        {
+          "feature": "vis_proxy",
+          "contribution": -2.3125
+        },
+        {
+          "feature": "shortwave_radiation_sum",
+          "contribution": -0.5075
+        }
+      ],
+      "status": "WIN",
+      "result": 8.88888888888889,
+      "actual_temp": 8.88888888888889,
+      "pnl": 252.49,
+      "resolution_source": "Polymarket (Wunderground)"
+    },
+    {
+      "id": 12,
+      "timestamp": "2026-02-01T13:19:35.832693+00:00",
+      "target_date": "2026-02-01",
+      "bin": "7\u00b0C",
+      "trade_type": "BUY",
+      "model_prob": 0.4588,
+      "model_p50": 9.47,
+      "market_price": 0.1055,
+      "value_gap": 0.3533,
+      "market_slug": "highest-temperature-in-london-on-february-1",
+      "amount": 29.78,
+      "model_mae": 0.3305,
+      "top_features": [
+        {
+          "feature": "roll3_tmax",
+          "contribution": -2.6365
+        },
+        {
+          "feature": "vis_proxy",
+          "contribution": -2.3125
+        },
+        {
+          "feature": "shortwave_radiation_sum",
+          "contribution": -0.5075
+        }
+      ],
+      "status": "LOSS",
+      "result": 8.88888888888889,
+      "actual_temp": 8.88888888888889,
+      "pnl": -29.78,
+      "resolution_source": "Polymarket (Wunderground)"
+    },
+    {
+      "id": 13,
+      "timestamp": "2026-02-01T13:19:35.832693+00:00",
+      "target_date": "2026-02-01",
+      "bin": "11\u00b0C or higher",
+      "trade_type": "BUY",
+      "model_prob": 0.4588,
+      "model_p50": 9.47,
+      "market_price": 0.1055,
+      "value_gap": 0.3533,
+      "market_slug": "highest-temperature-in-london-on-february-1",
+      "amount": 29.78,
+      "model_mae": 0.3305,
+      "top_features": [
+        {
+          "feature": "roll3_tmax",
+          "contribution": -2.6365
+        },
+        {
+          "feature": "vis_proxy",
+          "contribution": -2.3125
+        },
+        {
+          "feature": "shortwave_radiation_sum",
+          "contribution": -0.5075
+        }
+      ],
+      "status": "LOSS",
+      "result": 8.88888888888889,
+      "actual_temp": 8.88888888888889,
+      "pnl": -29.78,
+      "resolution_source": "Polymarket (Wunderground)"
+    },
+    {
+      "id": 11,
+      "timestamp": "2026-02-02T09:02:04.312218+00:00",
+      "target_date": "2026-02-03",
+      "bin": "8\u00b0C",
+      "trade_type": "BUY",
+      "model_prob": 0.4894,
+      "model_p50": 8.24,
+      "market_price": 0.195,
+      "value_gap": 0.2944,
+      "market_slug": "highest-temperature-in-london-on-february-3",
+      "amount": 43.29,
+      "model_mae": 0.3305,
+      "top_features": [
+        {
+          "feature": "vis_proxy",
+          "contribution": -2.9754
+        },
+        {
+          "feature": "roll3_tmax",
+          "contribution": -2.5423
+        },
+        {
+          "feature": "dewpoint",
+          "contribution": -1.268
+        }
+      ],
+      "status": "LOSS",
+      "result": 7.222222222222222,
+      "actual_temp": 7.222222222222222,
+      "pnl": -43.29,
+      "resolution_source": "Polymarket (Wunderground)"
+    },
+    {
+      "id": 14,
+      "timestamp": "2026-02-04T01:14:54.257852+00:00",
+      "target_date": "2026-02-05",
+      "bin": "10\u00b0C",
+      "trade_type": "BUY",
+      "model_prob": 0.5429,
+      "model_p50": 9.96,
+      "market_price": 0.37,
+      "value_gap": 0.1729,
+      "market_slug": "highest-temperature-in-london-on-february-5",
+      "amount": 67.05,
+      "model_mae": 0.3305,
+      "top_features": [
+        {
+          "feature": "roll3_tmax",
+          "contribution": -2.8557
+        },
+        {
+          "feature": "vis_proxy",
+          "contribution": -2.0293
+        },
+        {
+          "feature": "shortwave_radiation_sum",
+          "contribution": -0.457
+        }
+      ],
+      "status": "LOSS",
+      "result": 7.777777777777778,
+      "actual_temp": 7.777777777777778,
+      "pnl": -67.05,
+      "resolution_source": "Polymarket (Wunderground)"
+    },
+    {
+      "id": 15,
+      "timestamp": "2026-02-06T09:02:19.506225+00:00",
+      "target_date": "2026-02-06",
+      "bin": "12\u00b0C",
+      "trade_type": "BUY",
+      "model_prob": 0.288,
+      "model_p50": 11.26,
+      "market_price": 0.145,
+      "value_gap": 0.143,
+      "market_slug": "highest-temperature-in-london-on-february-6",
+      "amount": 10.34,
+      "model_mae": 0.3305,
+      "top_features": [
+        {
+          "feature": "roll3_tmax",
+          "contribution": -3.0519
+        },
+        {
+          "feature": "vis_proxy",
+          "contribution": -2.032
+        },
+        {
+          "feature": "dewpoint",
+          "contribution": 0.7504
+        }
+      ],
+      "token_id": "24271291694541063192632628825695229567376188033578897812872073910288454827973",
+      "status": "PENDING",
+      "result": null,
+      "actual_temp": null,
+      "pnl": null
+    },
+    {
+      "id": 16,
+      "timestamp": "2026-02-06T16:18:00.778140+00:00",
+      "target_date": "2026-02-08",
+      "bin": "11\u00b0C",
+      "trade_type": "BUY",
+      "model_prob": 0.7268,
+      "model_p50": 10.81,
+      "market_price": 0.36,
+      "value_gap": 0.3668,
+      "market_slug": "highest-temperature-in-london-on-february-8",
+      "amount": 65.86,
+      "model_mae": 0.3305,
+      "top_features": [
+        {
+          "feature": "roll3_tmax",
+          "contribution": -2.4525
+        },
+        {
+          "feature": "vis_proxy",
+          "contribution": -1.9314
+        },
+        {
+          "feature": "shortwave_radiation_sum",
+          "contribution": -0.4892
+        }
+      ],
+      "token_id": "46096137692949278785831735337417285638432371702750808428973823035177342425108",
+      "status": "PENDING",
+      "result": null,
+      "actual_temp": null,
+      "pnl": null
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-01-27T01:52:29.497743",
+      "balance": 1000.0
+    },
+    {
+      "date": "2026-01-29T18:31:34.425739",
+      "balance": 900.0
+    },
+    {
+      "date": "2026-01-29T18:34:37.332243",
+      "balance": 1127.78
+    },
+    {
+      "date": "2026-01-30T00:19:27.143538",
+      "balance": 1027.78
+    },
+    {
+      "date": "2026-01-31T11:54:59.511449",
+      "balance": 976.39
+    },
+    {
+      "date": "2026-02-01T00:01:20.406599",
+      "balance": 1065.07
+    },
+    {
+      "date": "2026-02-01T00:06:25.586580",
+      "balance": 1065.07
+    },
+    {
+      "date": "2026-02-02T00:05:42.032088+00:00",
+      "balance": 1035.29
+    },
+    {
+      "date": "2026-02-02T00:34:34.762341+00:00",
+      "balance": 1005.51
+    },
+    {
+      "date": "2026-02-02T09:21:27.231599+00:00",
+      "balance": 975.73
+    },
+    {
+      "date": "2026-02-02T09:43:29.903204+00:00",
+      "balance": 945.95
+    },
+    {
+      "date": "2026-02-02T09:59:18.550124+00:00",
+      "balance": 1198.44
+    },
+    {
+      "date": "2026-02-02T10:00:54.480590+00:00",
+      "balance": 1391.37
+    },
+    {
+      "date": "2026-02-03T20:44:31.708734+00:00",
+      "balance": 1338.12
+    },
+    {
+      "date": "2026-02-03T21:06:00.873758+00:00",
+      "balance": 1440.27
+    },
+    {
+      "date": "2026-02-04T01:14:40.635572+00:00",
+      "balance": 1396.98
+    },
+    {
+      "date": "2026-02-06T08:24:32.463868+00:00",
+      "balance": 1329.93
+    }
+  ]
+}
