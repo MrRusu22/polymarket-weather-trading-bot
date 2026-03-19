@@ -257,7 +257,6 @@ Every training run reports quantile calibration:
 
 ## Important Notes
 
-- This build runs in **simulation mode only**. Live trading with real funds is disabled.
 - The station used for resolution is EGLC (London City Airport, Station 03772). Do not substitute Heathrow or London averages.
 - Lagged features always use `.shift(1)` or greater to prevent data leakage.
 - Backtest logic matches live signal generation exactly.
